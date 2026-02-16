@@ -1,0 +1,684 @@
+body{
+margin:0;
+font-family:Inter, sans-serif;
+background:black;
+color:white;
+overflow-x:hidden;
+}
+
+/* HEADER */
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:25px 60px;
+background:rgba(0,0,0,0.6);
+position:fixed;
+width:100%;
+z-index:1000;
+backdrop-filter:blur(10px);
+}
+
+.logo{
+font-family:"Playfair Display", serif;
+font-size:32px;
+color:gold;
+letter-spacing:3px;
+}
+
+nav a{
+margin:20px;
+color:white;
+text-decoration:none;
+font-weight:300;
+transition:0.3s;
+}
+
+nav a:hover{
+color:gold;
+}
+
+/* HERO */
+
+.hero{
+height:100vh;
+background:url("images/hero.jpg") center/cover no-repeat;
+display:flex;
+justify-content:center;
+align-items:center;
+position:relative;
+text-align:center;
+}
+
+.hero::before{
+content:"";
+position:absolute;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.55);
+}
+
+.hero h1{
+position:relative;
+font-family:"Playfair Display", serif;
+font-size:70px;
+letter-spacing:5px;
+animation:fadeUp 1.5s;
+}
+
+.hero p{
+position:relative;
+color:#ccc;
+font-size:20px;
+animation:fadeUp 2s;
+}
+
+.hero button{
+position:relative;
+margin-top:20px;
+padding:15px 40px;
+background:linear-gradient(145deg,gold,#d4af37);
+border:none;
+font-size:16px;
+cursor:pointer;
+transition:0.4s;
+border-radius:6px;
+}
+
+.hero button:hover{
+transform:scale(1.05);
+box-shadow:0 0 20px gold;
+}
+
+/* SECTIONS */
+
+section{
+padding:120px 20px;
+text-align:center;
+}
+
+section h2{
+font-family:"Playfair Display", serif;
+font-size:50px;
+color:gold;
+margin-bottom:40px;
+}
+
+/* PRODUCTS */
+
+.products{
+display:flex;
+flex-wrap:wrap;
+gap:40px;
+justify-content:center;
+}
+
+.product{
+background:linear-gradient(145deg,#0a0a0a,#111);
+border-radius:15px;
+overflow:hidden;
+transition:0.5s;
+width:280px;
+border:1px solid rgba(255,215,0,0.2);
+}
+
+.product:hover{
+transform:translateY(-10px) scale(1.02);
+box-shadow:
+0 0 20px rgba(255,215,0,0.2),
+0 0 40px rgba(255,215,0,0.15);
+}
+
+.product img{
+width:100%;
+height:350px;
+object-fit:cover;
+}
+
+.product h3{
+padding:10px;
+font-family:"Playfair Display", serif;
+}
+
+.product p{
+color:gold;
+font-weight:bold;
+font-size:18px;
+margin-bottom:10px;
+}
+
+.product button{
+margin:15px;
+width:90%;
+background:linear-gradient(145deg,gold,#d4af37);
+border:none;
+padding:12px;
+cursor:pointer;
+font-weight:bold;
+border-radius:6px;
+transition:0.3s;
+}
+
+.product button:hover{
+box-shadow:
+0 0 10px gold,
+0 0 25px rgba(255,215,0,0.5);
+}
+
+/* FACTORY BOX */
+
+.factory-box{
+background:linear-gradient(145deg,#0a0a0a,#111);
+padding:40px;
+margin:auto;
+max-width:700px;
+border-radius:15px;
+border:1px solid rgba(255,215,0,0.3);
+box-shadow:0 0 30px rgba(255,215,0,0.15);
+}
+
+/* REVIEWS */
+
+.review{
+background:linear-gradient(145deg,#0a0a0a,#111);
+padding:20px;
+margin:15px auto;
+max-width:600px;
+border-radius:10px;
+border:1px solid rgba(255,215,0,0.2);
+}
+
+/* ORDER FORM */
+
+form{
+display:flex;
+flex-direction:column;
+gap:15px;
+max-width:400px;
+margin:auto;
+}
+
+form input, form select{
+padding:12px;
+border:none;
+border-radius:5px;
+background:#111;
+color:white;
+}
+
+form button{
+background:linear-gradient(145deg,gold,#d4af37);
+border:none;
+padding:15px;
+cursor:pointer;
+font-weight:bold;
+border-radius:6px;
+}
+
+form button:hover{
+box-shadow:
+0 0 10px gold,
+0 0 25px rgba(255,215,0,0.5);
+}
+
+/* HIDDEN */
+
+.hidden{
+display:none;
+}
+
+/* FOOTER */
+
+footer{
+padding:40px;
+text-align:center;
+color:#777;
+background:#0a0a0a;
+border-top:1px solid rgba(255,215,0,0.2);
+}
+
+/* ANIMATION */
+
+@keyframes fadeUp{
+from{
+opacity:0;
+transform:translateY(50px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+/* SCROLLBAR LUXURY */
+
+::-webkit-scrollbar{
+width:8px;
+}
+
+::-webkit-scrollbar-track{
+background:black;
+}
+
+::-webkit-scrollbar-thumb{
+background:gold;
+border-radius:10px;
+}
+
+/* CRAFT GRID */
+
+.craft-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit, minmax(320px, 1fr));
+gap:40px;
+max-width:1300px;
+margin:auto;
+padding-top:40px;
+}
+
+.craft-item{
+background:linear-gradient(145deg,#0a0a0a,#111);
+border-radius:15px;
+padding:20px;
+border:1px solid rgba(255,215,0,0.2);
+transition:all 0.5s ease;
+text-align:left;
+position:relative;
+overflow:hidden;
+}
+
+.craft-item::before{
+content:"";
+position:absolute;
+top:0;
+left:-100%;
+width:100%;
+height:100%;
+background:linear-gradient(120deg,transparent,rgba(255,215,0,0.15),transparent);
+transition:0.6s;
+}
+
+.craft-item:hover::before{
+left:100%;
+}
+
+.craft-item:hover{
+transform:translateY(-12px) scale(1.02);
+box-shadow:
+0 0 20px rgba(255,215,0,0.2),
+0 0 40px rgba(255,215,0,0.15);
+}
+
+.craft-item img{
+width:100%;
+height:340px;
+object-fit:cover;
+border-radius:10px;
+margin-bottom:15px;
+transition:transform 0.6s ease;
+}
+
+.craft-item:hover img{
+transform:scale(1.05);
+}
+
+.craft-item h3{
+color:gold;
+font-family:"Playfair Display", serif;
+margin-bottom:10px;
+font-size:24px;
+}
+
+.craft-item p{
+color:#bbb;
+line-height:1.7;
+font-size:15px;
+}
+
+/* GLOBAL BUTTON */
+
+button{
+background:linear-gradient(145deg,gold,#d4af37);
+color:black;
+border:none;
+padding:12px 24px;
+cursor:pointer;
+font-weight:bold;
+border-radius:6px;
+transition:all 0.3s ease;
+}
+
+button:hover{
+transform:scale(1.05);
+box-shadow:
+0 0 10px gold,
+0 0 25px rgba(255,215,0,0.5);
+}
+
+/* TEXT WIDTH */
+
+#history p,
+#contact p,
+#factory p{
+max-width:900px;
+margin:auto;
+line-height:1.8;
+color:#ccc;
+}
+
+/* SMOOTH SCROLL */
+
+html{
+scroll-behavior:smooth;
+}
+
+/* LUXURY FADE ANIMATION */
+
+.hidden-start {
+
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 1s ease;
+
+}
+
+.show {
+
+  opacity: 1;
+  transform: translateY(0);
+
+}
+/* ============================= */
+/* ROZA KZ WORLD-CLASS UPGRADES */
+/* ADD BELOW EVERYTHING */
+/* ============================= */
+
+
+/* CINEMATIC HERO OVERLAY UPGRADE */
+
+.hero::after{
+content:"";
+position:absolute;
+width:100%;
+height:100%;
+top:0;
+left:0;
+background:
+linear-gradient(to bottom, rgba(0,0,0,0.7), rgba(0,0,0,0.95)),
+radial-gradient(circle at center, transparent 40%, black 95%);
+pointer-events:none;
+}
+
+
+/* LOGO ULTRA LUXURY GLOW */
+
+.logo{
+text-shadow:
+0 0 5px gold,
+0 0 15px gold,
+0 0 30px rgba(255,215,0,0.5),
+0 0 60px rgba(255,215,0,0.3);
+animation: logoGlow 3s ease-in-out infinite alternate;
+}
+
+@keyframes logoGlow{
+from{
+text-shadow:
+0 0 5px gold,
+0 0 15px gold,
+0 0 30px rgba(255,215,0,0.4);
+}
+to{
+text-shadow:
+0 0 10px gold,
+0 0 30px gold,
+0 0 60px rgba(255,215,0,0.8);
+}
+}
+
+
+/* PRODUCT GOLD SHIMMER EFFECT */
+
+.product::after{
+content:"";
+position:absolute;
+top:0;
+left:-120%;
+width:120%;
+height:100%;
+background:linear-gradient(
+120deg,
+transparent,
+rgba(255,215,0,0.25),
+transparent
+);
+transition:1s;
+}
+
+.product:hover::after{
+left:120%;
+}
+
+
+/* SECTION GOLD DIVIDER LINE */
+
+section::after{
+content:"";
+width:120px;
+height:1px;
+background:gold;
+display:block;
+margin:60px auto 0 auto;
+opacity:0.4;
+}
+
+
+/* ULTRA SMOOTH PAGE LOAD */
+
+body{
+animation: luxuryFadeIn 1.5s ease;
+}
+
+@keyframes luxuryFadeIn{
+from{
+opacity:0;
+}
+to{
+opacity:1;
+}
+}
+
+
+/* IMAGE CINEMATIC DEPTH */
+
+.product img,
+.craft-item img{
+filter:contrast(1.05) brightness(0.95);
+transition:all 0.6s ease;
+}
+
+.product:hover img,
+.craft-item:hover img{
+filter:contrast(1.15) brightness(1.05);
+}
+
+
+/* HEADER SCROLL EFFECT */
+
+header.scrolled{
+background:rgba(0,0,0,0.9);
+box-shadow:0 0 30px rgba(255,215,0,0.15);
+transition:0.4s;
+}
+
+
+/* BUTTON ULTRA PREMIUM EFFECT */
+
+button{
+position:relative;
+overflow:hidden;
+}
+
+button::before{
+content:"";
+position:absolute;
+top:0;
+left:-100%;
+width:100%;
+height:100%;
+background:linear-gradient(
+120deg,
+transparent,
+rgba(255,255,255,0.4),
+transparent
+);
+transition:0.6s;
+}
+
+button:hover::before{
+left:100%;
+}
+
+
+/* GLOBAL LUXURY TEXT RENDER */
+
+h1, h2, h3{
+text-rendering:optimizeLegibility;
+-webkit-font-smoothing:antialiased;
+}
+
+
+/* SUBTLE GOLD BACKGROUND GRAIN */
+
+body::before{
+content:"";
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+pointer-events:none;
+background-image:url("https://www.transparenttextures.com/patterns/asfalt-light.png");
+opacity:0.03;
+z-index:9999;
+}
+
+
+/* ULTRA SMOOTH ALL TRANSITIONS */
+
+*{
+transition:
+background 0.4s ease,
+color 0.4s ease,
+box-shadow 0.4s ease,
+transform 0.4s ease;
+}
+
+
+/* HERO TEXT CINEMATIC ANIMATION */
+
+.hero h1{
+animation: cinematicFadeUp 1.8s ease;
+}
+
+.hero p{
+animation: cinematicFadeUp 2.2s ease;
+}
+
+.hero button{
+animation: cinematicFadeUp 2.6s ease;
+}
+
+@keyframes cinematicFadeUp{
+from{
+opacity:0;
+transform:translateY(60px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+
+/* LUXURY SCROLL DEPTH EFFECT */
+
+section{
+transform:translateZ(0);
+}
+
+
+/* END OF ROZA KZ WORLD CLASS */
+.craft-item {
+opacity: 0;
+transform: translateY(60px);
+transition: all 1.2s cubic-bezier(.16,1,.3,1);
+}
+
+.craft-item.show {
+opacity: 1;
+transform: translateY(0);
+}
+
+.craft-item img {
+filter: brightness(0.85) contrast(1.1);
+}
+
+.craft-item:hover img {
+filter: brightness(1) contrast(1.2);
+}
+/* FACTORY CINEMATIC GALLERY */
+
+#factory-gallery{
+background:#0a0a0a;
+padding:120px 8%;
+}
+
+.factory-gallery{
+display:flex;
+flex-direction:column;
+gap:120px;
+}
+
+.factory-item{
+display:flex;
+align-items:center;
+gap:80px;
+opacity:0;
+transform:translateY(100px);
+transition:all 1.4s cubic-bezier(.16,1,.3,1);
+}
+
+.factory-item.show{
+opacity:1;
+transform:translateY(0);
+}
+
+.factory-item img{
+width:50%;
+border-radius:6px;
+filter:brightness(.75);
+transition:1.2s;
+}
+
+.factory-item:hover img{
+filter:brightness(1);
+transform:scale(1.02);
+}
+
+.factory-text{
+width:50%;
+}
+
+.factory-text h3{
+font-family:'Playfair Display',serif;
+font-size:36px;
+margin-bottom:20px;
+}
+
+.factory-text p{
+font-size:18px;
+line-height:1.7;
+color:#ccc;
+}
